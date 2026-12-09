@@ -1,0 +1,35 @@
+{
+  "welcome": "Welcome {name}",
+  "@welcome": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "medicineStore": "Medicine Store",
+  "orderHistory": "Order History",
+  "viewOrders": "View previous and current orders",
+  "settings": "Settings",
+  "language": "Language",
+  "chooseLanguage": "Choose application language",
+  "english": "English",
+  "french": "French",
+  "darkMode": "Dark mode",
+  "enableDarkTheme": "Enable dark theme",
+  "searchMedicine": "Search for a medicine...",
+  "noMedicines": "No medicines available",
+  "noMedicineFound": "No medicine found",
+  "available": "Available ({quantity})",
+  "@available": {
+    "placeholders": {
+      "quantity": {
+        "type": "int"
+      }
+    }
+  },
+  "outOfStock": "Out of stock",
+  "failedLoad": "Failed to load medicines",
+  "retry": "Retry",
+  "logout": "Logout"
+}
