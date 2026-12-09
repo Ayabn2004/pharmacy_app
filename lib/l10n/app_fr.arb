@@ -1,0 +1,37 @@
+
+{
+  "welcome": "Bienvenue {name}",
+  "@welcome": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "medicineStore": "Pharmacie",
+  "orderHistory": "Historique des commandes",
+  "viewOrders": "Consulter les commandes précédentes et actuelles",
+  "settings": "Paramètres",
+  "language": "Langue",
+  "chooseLanguage": "Choisir la langue de l'application",
+  "english": "Anglais",
+  "french": "Français",
+  "darkMode": "Mode sombre",
+  "enableDarkTheme": "Activer le thème sombre",
+  "searchMedicine": "Rechercher un médicament...",
+  "noMedicines": "Aucun médicament disponible",
+  "noMedicineFound": "Aucun médicament trouvé",
+  "available": "Disponible ({quantity})",
+  "@available": {
+    "placeholders": {
+      "quantity": {
+        "type": "int"
+      }
+    }
+  },
+  "outOfStock": "Rupture de stock",
+  "failedLoad": "Impossible de charger les médicaments",
+  "retry": "Réessayer",
+  "logout": "Déconnexion"
+}
+
